@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Esportes Jovem - Secretaria de Esportes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Esportes Jovem</h1>
+    <h2>Secretaria de Esportes - Indaiatuba</h2>
+  </header>
+
+  <div class="container">
+
+    <!-- Formulário -->
+    <div class="form-section">
+      <h3>Encontrar Vagas</h3>
+
+      <form id="vagaForm">
+        <label for="modalidade">Modalidade</label>
+        <select id="modalidade">
+          <option value="">Todas as modalidades...</option>
+          <option>Futebol</option>
+          <option>Basquete</option>
+          <option>Natação</option>
+          <option>Vôlei</option>
+          <option>Judô</option>
+          <option>Dança</option>
+        </select>
+
+        <label for="nucleo">Núcleo</label>
+        <select id="nucleo">
+          <option value="">Todos os núcleos...</option>
+          <option>Arena Aldrovandi</option>
+          <option>Complexo Morada do Sol</option>
+          <option>Campo Oliveira Camargo</option>
+        </select>
+
+        <label for="idade">Idade do Jovem</label>
+        <input type="number" id="idade" placeholder="Digite a idade..." min="5" max="18">
+
+        <label for="turno">Turno</label>
+        <select id="turno">
+          <option value="">Todos os turnos...</option>
+          <option>Manhã</option>
+          <option>Tarde</option>
+          <option>Noite</option>
+        </select>
+
+        <div class="btn-group">
+          <button type="submit">Buscar Vagas</button>
+          <button type="button" class="clear-btn" id="limparBtn">Limpar</button>
+        </div>
+
+        <div class="form-section">
+  <h3>Cadastro de Aluno</h3>
+
+  <form id="cadastroForm">
+    <label for="nomeAluno">Nome do Aluno</label>
+    <input type="text" id="nomeAluno" placeholder="Digite o nome..." required>
+
+    <label for="idadeAluno">Idade</label>
+    <input type="number" id="idadeAluno" placeholder="Digite a idade..." min="5" max="18" required>
+
+    <label for="modalidadeAluno">Modalidade</label>
+    <select id="modalidadeAluno" required>
+      <option value="">Selecione a modalidade...</option>
+      <option>Futebol</option>
+      <option>Basquete</option>
+      <option>Natação</option>
+      <option>Vôlei</option>
+      <option>Judô</option>
+      <option>Dança</option>
+    </select>
+
+    <label for="contatoAluno">Contato</label>
+    <input type="text" id="contatoAluno" placeholder="Telefone ou e-mail..." required>
+
+    <button type="submit">Cadastrar Aluno</button>
+  </form>
+
+  <div id="listaAlunos"></div>
+</div>
+
+      </form>
+
+      <div id="mensagem" class="mensagem"></div>
+      <div id="resultados"></div>
+    </div>
+
+    <!-- Mapa -->
+    <div class="map-section">
+      <h3>Mapa de Núcleos</h3>
+      <div class="mapa">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3659.9773761032744!2d-47.22210382383177!3d-23.4604964586819!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cf4b2b8e244e91%3A0x8cf3e0f33d7bb5f0!2sIndaiatuba%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1718219118194!5m2!1spt-BR!2sbr"
+          width="100%" height="180" style="border:0;" allowfullscreen loading="lazy"></iframe>
+      </div>
+
+      <h3>Núcleos Disponíveis</h3>
+
+      <div class="nucleo">
+        <h4>Arena Aldrovandi</h4>
+        <p>Av. Ângelo Bertelli Neto, 1000 – Jardim Carlos Aldrovandi</p>
+        <p>📞 (19) 3816-6819</p>
+        <div class="modalidades">
+          <span class="tag">Natação</span>
+          <span class="tag">Caratê</span>
+          <span class="tag">Futsal</span>
+        </div>
+      </div>
+
+      <div class="nucleo">
+        <h4>Complexo Esportivo Morada do Sol</h4>
+        <p>Rua Ricardo Bergamini, 230 – Jardim Morada do Sol</p>
+        <p>📞 (19) 99698-8459</p>
+        <div class="modalidades">
+          <span class="tag">Basquete</span>
+          <span class="tag">Futebol</span>
+          <span class="tag">Natação</span>
+        </div>
+      </div>
+
+      <div class="nucleo">
+        <h4>Campo Oliveira Camargo</h4>
+        <p>Rua Manoel F. Ribeiro Garcia – Jardim Oliveira Camargo</p>
+        <p>📞 (19) 3816-6820</p>
+        <div class="modalidades">
+          <span class="tag">Futebol</span>
+          <span class="tag">Atletismo</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+

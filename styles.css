@@ -1,0 +1,230 @@
+/* ======== CONFIGURAÇÕES GERAIS ======== */
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(180deg, #eaf3fc 0%, #ffffff 100%);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ======== CABEÇALHO ======== */
+header {
+  background: linear-gradient(135deg, #004c8c, #007acc);
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+  width: 100%;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  border-bottom: 5px solid #003f6b;
+  border-radius: 0 0 25px 25px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2em;
+  letter-spacing: 1px;
+}
+
+header h2 {
+  margin: 5px 0 0;
+  font-weight: 400;
+  font-size: 1.1em;
+  opacity: 0.9;
+}
+
+/* ======== CONTEÚDO PRINCIPAL ======== */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin: 50px auto;
+  justify-content: center;
+  max-width: 1100px;
+  width: 90%;
+}
+
+/* ======== CAIXAS ======== */
+.form-section, .map-section {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 25px;
+  flex: 1 1 420px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-section:hover, .map-section:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.form-section h3, .map-section h3 {
+  border-bottom: 3px solid #007acc;
+  padding-bottom: 10px;
+  margin-bottom: 25px;
+  color: #004c8c;
+  font-size: 1.3em;
+}
+
+/* ======== FORMULÁRIO ======== */
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+select, input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1.5px solid #ccc;
+  margin-bottom: 18px;
+  font-size: 1em;
+  transition: 0.3s;
+}
+
+select:focus, input:focus {
+  border-color: #007acc;
+  outline: none;
+  box-shadow: 0 0 8px rgba(0,122,204,0.3);
+}
+
+/* ======== BOTÕES ======== */
+.btn-group {
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  flex: 1;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1em;
+  transition: all 0.3s ease;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+button:first-child {
+  background: linear-gradient(135deg, #007acc, #005b99);
+  color: white;
+  box-shadow: 0 3px 8px rgba(0, 91, 153, 0.3);
+}
+
+button:first-child:hover {
+  background: linear-gradient(135deg, #005b99, #004c8c);
+  box-shadow: 0 4px 10px rgba(0, 91, 153, 0.4);
+}
+
+.clear-btn {
+  background-color: #e0e0e0;
+  color: #333;
+}
+
+.clear-btn:hover {
+  background-color: #cccccc;
+}
+
+/* ======== MENSAGEM ======== */
+.mensagem {
+  text-align: center;
+  font-weight: 600;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 15px;
+  display: none;
+}
+
+.mensagem.sucesso {
+  background-color: #dff7df;
+  color: #1f7a1f;
+  border: 1px solid #1f7a1f;
+}
+
+.mensagem.erro {
+  background-color: #ffe2e2;
+  color: #a00000;
+  border: 1px solid #a00000;
+}
+
+/* ======== MAPA ======== */
+.mapa {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  margin-bottom: 25px;
+}
+
+/* ======== NÚCLEOS ======== */
+.nucleo {
+  background-color: #f1f8ff;
+  border-left: 6px solid #007acc;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+.nucleo:hover {
+  background-color: #e1f0ff;
+  transform: scale(1.02);
+}
+
+.nucleo h4 {
+  margin: 0 0 8px;
+  color: #003f6b;
+}
+
+.nucleo p {
+  margin: 4px 0;
+  color: #333;
+}
+
+/* ======== ETIQUETAS ======== */
+.modalidades {
+  margin-top: 10px;
+}
+
+.tag {
+  display: inline-block;
+  background: linear-gradient(135deg, #007acc, #005b99);
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.9em;
+  margin: 3px;
+  transition: 0.3s;
+}
+
+.tag:hover {
+  background: #004c8c;
+  transform: scale(1.1);
+}
+
+/* ======== RESPONSIVIDADE ======== */
+@media (max-width: 700px) {
+  header h1 {
+    font-size: 1.7em;
+  }
+
+  .container {
+    margin: 30px 10px;
+  }
+
+  .form-section, .map-section {
+    flex: 1 1 100%;
+  }
+}
+
